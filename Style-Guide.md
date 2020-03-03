@@ -57,3 +57,8 @@ Dit wilt inhouden dat Lovr een online platform is voor singles die op zoek zijn 
   
 **Visie**
 Het is de bedoeling dat Lovr een online dating platform is waar veel studenten die opzoek zijn naar hun ware liefde een profiel aanmaken en beginnen met het exploreren van wat voor mensen er op de dating platform zitten. Ten slotte is het de bedoeling dat mensen een match vinden op basis van de voorkeuren en bio die hij/zij hebben aangemaakt.
+
+## Logboek Week 2
+In mijn [logboek van Week 1](https://github.com/Awana1/Blok-Tech/wiki/Log---Week-1) ziet u onder "Project-Tech" staan wat ik in de les heb gemaakt en wat ik vervolgens als huiswerk heb opgeleverd. Daarnaast kunt u zien wat ik voor de andere vakken van Blok Tech heb gedaan/opgeleverd.
+
+
