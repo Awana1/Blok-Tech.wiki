@@ -3,3 +3,6 @@
 Wanneer ik op school ben, wil ik mensen vinden op de dating app die met mij passen op basis van mijn persoonlijke voorkeur zodat ik sneller een match kan vinden.
 
 # Wireflow
+Ik heb voor de bovenstaande job story enkele wireflows ontworpen. Deze wireflows zijn ook gebaseerd op het mobile first approach die we voor back-end moeten aanhouden. Daarnaast zijn deze wireflows ook uitgewerkt op basis van functionaliteit (wat de gebruiker moet zien/kunnen doen). Ik heb er bewust voor gekozen om niet te kijken naar Progressive Enhancement die we bij Front-End meekregen. Overzicht van enkele wireflows kunnen in de toekomst verschillen zodra er Progressive Enhancement toegepast wordt.
+
+Logboek Week 2 In mijn logboek van Week 2 ziet u onder "Project-Tech" staan wat ik als huiswerk heb gemaakt en waar ik...
