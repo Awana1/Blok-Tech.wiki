@@ -16,4 +16,4 @@ Ik heb voor de bovenstaande job story enkele wireflows ontworpen. Deze wireflows
 
 
 # Logboek Week 2 
-In mijn logboek van Week 2 ziet u onder "Project-Tech" staan wat ik in de les heb gemaakt en wat ik vervolgens als huiswerk heb opgeleverd. Daarnaast kunt u zien wat ik voor de andere vakken van Blok Tech heb gedaan/opgeleverd.
+In mijn [logboek van Week 2](https://github.com/Awana1/Blok-Tech/wiki/Log---Week-2) ziet u onder "Project-Tech" staan wat ik in de les heb gemaakt en wat ik vervolgens als huiswerk heb opgeleverd. Daarnaast kunt u zien wat ik voor de andere vakken van Blok Tech heb gedaan/opgeleverd.
