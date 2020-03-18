@@ -3,7 +3,7 @@
 
 **Klas: Project-Tech-2**
 
-UPDATE: Voor week 1 heb ik voornamelijk onderzoek gedaan in wat andere dating platforms aanbieden en hoe ze hun inloggen/registreren formulieren hebben uitgewerkt. Dit heb ik later toegepast aangezien ik mijn onderzoek wil doen dat gerelateerd is op mijn job story.
+_**UPDATE:** Voor week 1 heb ik voornamelijk onderzoek gedaan in wat andere dating platforms aanbieden en hoe ze hun inloggen/registreren formulieren hebben uitgewerkt. Dit heb ik later toegepast aangezien ik mijn onderzoek wil doen dat gerelateerd is op mijn job story._
 
 ## Job Story
 
