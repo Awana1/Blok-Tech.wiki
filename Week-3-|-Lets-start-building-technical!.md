@@ -19,6 +19,6 @@ Deze _**.ejs**_ bestanden zullen in diverse specifieke pagina's ingeladen worden
 ## Technische onderzoek
 Ik heb onderzoek gedaan naar diverse _**NPM-Packages**_ die ik nodig zal hebben om mijn job story uit te werken. Ik zal hieronder mijn _**package.json**_ laten zien, daaronder zal ik in een tabel alle packages doornemen en wat ze voor mij zullen betekenen.
 
-<img width="695" alt="Schermafbeelding 2020-03-18 om 23 26 32" src="https://user-images.githubusercontent.com/60480091/77013417-4f8b3c00-6970-11ea-8648-060f9f03fb86.png">
+<img width="500" alt="Schermafbeelding 2020-03-18 om 23 26 32" src="https://user-images.githubusercontent.com/60480091/77013417-4f8b3c00-6970-11ea-8648-060f9f03fb86.png">
 
 
