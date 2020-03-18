@@ -18,12 +18,18 @@ Het valt mij gelijk op dat de Tinder een vibrante kleurenpallet heeft. Wat mij v
 
 Hieruit kon ik concluderen dat het bij Tinder vooral wordt gericht voor de jongeren. 
 
+<img width="840" alt="tinder" src="https://user-images.githubusercontent.com/60480091/77006249-6c207780-6962-11ea-89ec-7e54e215d0cf.png">
+
+
+
 ### #Swipelife
 Daarnaast zie je onder de pagina ook gelijk een banner met #swipelife. Dit is een online Tinder gemeenschap waarbij advies wordt gegeven voor de mensen die wat moeite hebben met daten. daarnaast zie je ook artikelen die te maken hebben met dating en mensen beter leren kennen.
 
 ### Progressive Disclosure
 
 Tinder maakt slim gebruik van progressive disclosure. Ik kan niet gelijk zien wat ik allemaal moet invullen om een account aan te maken. Tinder begint heel gemakkelijk door het vragen van je telefoonnummer als stap 1. Wat Tinder anders doet vergeleken met andere dating sites, is dat je bij Tinder als eerst een account moet aanmaken om te registreren, pas na het inloggen/registreren kan de gebruiker haar/zijn profiel aanmaken met interesses en foto's. Bij het aanmaken van een profiel wordt er ook gebruik gemaakt van progressive disclosure. 
+
+<img width="840" alt="tinder2" src="https://user-images.githubusercontent.com/60480091/77006372-a38f2400-6962-11ea-9716-e1179d6909cd.png">
 
 
 ### Bevindingen Tinder
@@ -43,6 +49,8 @@ Wat mij als eerst opvalt bij Parship, is dat het vooral gericht is op het oudere
 Bij Parship wordt er gebruik gemaakt van een eenvoudige kleurenpallet. Zo zien wij dat rood de primaire kleur is en de rest wit met blauwe knoppen. 
 
 Verder is er te zien dat Parship openbaar hun statistieken laten zien. Zo is er ook te zien dat ruim 76% van de gebruikers ouder dan 30 zijn. 
+
+<img width="840" alt="parship" src="https://user-images.githubusercontent.com/60480091/77006445-c6213d00-6962-11ea-9d73-263b247b2ceb.png">
 
 ### Autoriteit 
 Links onder de header is ook te zien dat Parship een 'Thuiswinkel Waarborg' sticker heeft. Om dit te onderbouwen zien we ook onder de sticker een banner met 3 feiten die de gebruiker zal moeten overtuigen. 
@@ -68,6 +76,10 @@ Bij Lexa krijg je als bezoeker een landingspagina te zien waarbij de website gel
 Zonder gelijk na te denken, ben je als bezoeker al bezig met het aanmaken van een profiel. 
 
 Lexa biedt de gebruiker niet aan om naar een ander pagina binnen de website te navigeren. Je zit namelijk vast als je geen account hebt. 
+
+<img width="840" alt="lexa" src="https://user-images.githubusercontent.com/60480091/77006406-aee24f80-6962-11ea-8664-b4d7470b9fde.png">
+
+<img width="840" alt="lexa2" src="https://user-images.githubusercontent.com/60480091/77006429-bb66a800-6962-11ea-88bc-1ada59cc98ac.png">
 
 ### Bevindingen Lexa
 
