@@ -3,6 +3,21 @@
 Azam Awan
 Klas: Project-Tech-2
 
+
+## Job Story
+
+### Login / Registeren formulier
+
+> Wanneer ik op mijn mobiel zit, wil ik heel eenvoudig een account aanmaken, zodat ik later in de dag aandachtig mijn dating profiel kan toevoegen.
+
+# Requirements List
+Ik heb mijn job story verdeeld in kleine functionaliteiten. Deze functionaliteiten zullen in een lijstweergave naar voren gebracht worden. 
+
+* Gebruiker krijgt een responsive webpagina te zien
+* Gebruiker kan Inloggen / Registreren (veilig)
+
+Er bestaan diverse NPM packages die mij zouden helpen met het uitwerken van mijn job story. Hierbij heb ik vooronderzoek gedaan en de gekozen NPM packages in een MoSCoW-tabel geplaatst.  
+
 ## MoSCoW Tabel
 
 De **MoSCoW-methode** is een wijze van prioriteiten stellen binnen het project. De eisen aan het resultaat van de project wordt hieronder ingedeeld. 
