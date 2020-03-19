@@ -51,6 +51,13 @@ Documentatie om onderdeel "**Onderzoeken**" te onderbouwen:
 
 Ten slotte heb ik mijn eindproduct op Github staan. Deze is ook live te bekijken via GH-Pages. In mijn repository staat ook een readme dat toelichting over mijn eindproduct geeft. Ten slotte heb ik ook een logboek en een wiki waarin ik mijn documentatie en aanpassingen bijhoud. 
 
+<img width="700" alt="Schermafbeelding 2020-03-19 om 11 19 36" src="https://user-images.githubusercontent.com/60480091/77073529-bdc31380-69ef-11ea-91c4-33af144578b7.png">
+<img width="700" alt="Schermafbeelding 2020-03-19 om 11 19 52" src="https://user-images.githubusercontent.com/60480091/77073536-c0be0400-69ef-11ea-97bf-1bd4c2bbd837.png">
+<img width="700" alt="login" src="https://user-images.githubusercontent.com/60480091/77073571-cb789900-69ef-11ea-8cf4-d3a45304b0b3.png">
+<img width="700" alt="registreren" src="https://user-images.githubusercontent.com/60480091/77073582-ce738980-69ef-11ea-9f31-1c65ac819c20.png">
+<img width="700" alt="Schermafbeelding 2020-03-19 om 14 45 47" src="https://user-images.githubusercontent.com/60480091/77073971-5ce80b00-69f0-11ea-982c-6af6f8a1e7b4.png">
+<img width="700" alt="Schermafbeelding 2020-03-19 om 14 43 36" src="https://user-images.githubusercontent.com/60480091/77073763-0d094400-69f0-11ea-866c-7d6fb9257244.png">
+
 ## Conclusie
 
 Ik vond het zeer leerzaam om aan assignment 1 voor Blok-Tech te werken. Ik heb veel geleerd als het gaat om NodeJS en NPM. Daarnaast ben ik meer zelfverzekerd geworden als het gaat om coderen. Ben trots dat ik nu basiskennis beschik en nu verder kan duiken in NPM en NodeJS voor assignment 2.
