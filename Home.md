@@ -15,5 +15,8 @@ Hieronder staat een live link van mijn assessment 1.
 
 https://lovr-bt.herokuapp.com/
 
+![logo3 width="10"](https://user-images.githubusercontent.com/60480091/77090228-236eca00-6a07-11ea-8668-ffc9a96d3657.png)
+
+
 
 
