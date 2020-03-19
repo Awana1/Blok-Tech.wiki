@@ -16,7 +16,7 @@ Zo heb ik de volgende design patterns meegenomen in mijn ontwerp:
 
 Documentatie om onderdeel "**Conceptualisatie**" te onderbouwen:
 * [Week 1 | Benchmark Onderzoek](https://github.com/Awana1/Blok-Tech/wiki/Week-1-%7C-Benchmark-Onderzoek)
-* [Week 1 | Styleguide](https://github.com/Awana1/Blok-Tech/wiki/Week-1-%7C-Style-Guide)
+* [Week 1 | Style Guide Lovr](https://github.com/Awana1/Blok-Tech/wiki/Week-1-%7C-Style-Guide-Lovr)
 
 ## Verbeelden
 
