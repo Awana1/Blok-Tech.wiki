@@ -1,7 +1,6 @@
 # Week 3 | Lets start building technical!
 
-Azam Awan
-Project-Tech-2
+Azam Awan | Klas: Project-Tech-2
 
 ## Eerste Build
 Ik had al een voorsprong genomen om de eerste schermen al in express te maken. Daarnaast heb ik onderzoek gedaan naar diverse _**Templating Engines**_. Ik had besloten dat ik gebruik zal maken van _**EJS**_. 
