@@ -5,6 +5,7 @@ In deze wiki kan je door middel van mijn logboeken mijn progressie binnen Blok T
 
 Voor mijn project heb ik de volgende Job Story uitgewerkt: 
 
+**Job Story**
 > Wanneer ik op mijn mobiel zit, wil ik heel eenvoudig een account aanmaken, zodat ik later in de dag aandachtig mijn dating profiel kan toevoegen.
 
 Mijn primaire doelstelling van dit project was om een inlog/registratie formulier aan te maken, dit is ook terug te vinden in mijn documentatie. 
