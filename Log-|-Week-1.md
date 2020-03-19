@@ -1,4 +1,6 @@
-# Week 1
+# Logboek | Week 1
+
+Azam Awan | Klas: Project-Tech-2
 
 ## Javascript bootcamp
 Ik heb in deze week de javascript bootcamp gevolgd. Voor mijn gevoel was het meer een refreshment van wat ik in het vorige schooljaar tijdens het propedeuse leerjaar heb meegekregen. Enkele functies die ik heb geleerd waren nieuw en waren ook zeer handig om te weten.
