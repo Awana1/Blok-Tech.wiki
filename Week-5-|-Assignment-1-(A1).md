@@ -49,7 +49,9 @@ Documentatie om onderdeel "**Onderzoeken**" te onderbouwen:
 
 ## Maken
 
-Ten slotte heb ik mijn eindproduct op Github staan. Deze is ook live te bekijken via GH-Pages. In mijn repository staat ook een readme dat toelichting over mijn eindproduct geeft. Ten slotte heb ik ook een logboek en een wiki waarin ik mijn documentatie en aanpassingen bijhoud. 
+Ten slotte heb ik mijn eindproduct op Github staan. Deze is ook live te bekijken via Heroku. In mijn repository staat ook een readme dat toelichting over mijn eindproduct geeft. Ten slotte heb ik ook een logboek en een wiki waarin ik mijn documentatie en aanpassingen bijhoud. 
+
+https://lovr-bt.herokuapp.com/index
 
 <img width="700" alt="Schermafbeelding 2020-03-19 om 11 19 36" src="https://user-images.githubusercontent.com/60480091/77073529-bdc31380-69ef-11ea-91c4-33af144578b7.png">
 <img width="700" alt="Schermafbeelding 2020-03-19 om 11 19 52" src="https://user-images.githubusercontent.com/60480091/77073536-c0be0400-69ef-11ea-97bf-1bd4c2bbd837.png">
