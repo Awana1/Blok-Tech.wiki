@@ -1,4 +1,6 @@
-# Week 2
+# Logboek | Week 2
+
+Azam Awan | Klas: Project-Tech-2
 
 ## Project Tech
 Voor week 2 hebben we een tutorial moeten volgen die ons de basics van de command line (terminal) doorloopt. 
