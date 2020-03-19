@@ -14,6 +14,10 @@ Zo heb ik de volgende design patterns meegenomen in mijn ontwerp:
 * Vibrante kleuren gebruiken in mijn ontwerp
 * Single landingspagina als homepagina waar de gebruiker geïnstrueerd wordt om een account aan te maken.
 
+Documentatie om onderdeel "**Conceptualisatie**" te onderbouwen:
+* [Week 1 | Benchmark Onderzoek](https://github.com/Awana1/Blok-Tech/wiki/Week-1-%7C-Benchmark-Onderzoek)
+* [Week 1 | Styleguide](https://github.com/Awana1/Blok-Tech/wiki/Week-1-%7C-Style-Guide)
+
 ## Verbeelden
 
 Ik heb een passende style guide gemaakt voor mijn eindproduct. Ik heb daarbij een heldere en passende job story bedacht die ik wil uitwerken als functie. 
@@ -26,11 +30,22 @@ Ik heb een passende style guide gemaakt voor mijn eindproduct. Ik heb daarbij ee
 
 Deze job story heb ik concreet uitgewerkt door deze uit te werken in schetsen, wireframes en wireflows.
 
+Documentatie om onderdeel "**Verbeelden**" te onderbouwen:
+* [Week 2 | Static Site](https://github.com/Awana1/Blok-Tech/wiki/Week-2-%7C-Static-Site)
+* [Week 2 | Write, sketch and design (Job Story)](https://github.com/Awana1/Blok-Tech/wiki/Week-2-%7C-Write,-sketch-and-design-(Job-Story))
+
+
 ## Onderzoeken
 
 Ik heb onderzoek gedaan naar diverse code standaarden en code styles. Daarbij heb ik gebruik gemaakt van diverse NPM packages en een template engine. 
 
 In de bovenstaande link heb ik ook toegelicht waarom ik bepaalde keuzes heb gemaakt en wat elk NPM package ervoor zorgt binnen mijn web applicatie. Deze keuze heb ik ook onderbouwd in een MoSCoW-tabel om prioriteiten binnen het project te stellen. 
+
+Documentatie om onderdeel "**Onderzoeken**" te onderbouwen:
+* [Week 3 | Feedback Moment](https://github.com/Awana1/Blok-Tech/wiki/Week-3-%7C-Feedback-Moment)
+* [Week 3 | Lets start building technical!](https://github.com/Awana1/Blok-Tech/wiki/Week-3-%7C-Lets-start-building-technical!)
+* --
+* [Week 4 | Requirements List (MoSCoW)](https://github.com/Awana1/Blok-Tech/wiki/Week-4-%7C-Requirements-List-(MoSCoW))
 
 ## Maken
 
