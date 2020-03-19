@@ -1,2 +1,18 @@
-# Welkom in mijn wiki!
+# Welkom in mijn wiki voor Blok-Tech!
+
+## Introductie
+In deze wiki kan je door middel van mijn logboeken mijn progressie binnen Blok Tech bijhouden. Daarnaast zie je ook per week wat ik allemaal heb gemaakt als huiswerk. 
+
+Voor mijn project heb ik de volgende Job Story uitgewerkt: 
+
+...
+
+Mijn primaire doelstelling van dit project was om een inlog/registratie formulier aan te maken, dit is ook terug te vinden in mijn documentatie. 
+
+## Live Link
+Hieronder staat een live link van mijn assessment 1.
+
+https://lovr-bt.herokuapp.com/
+
+
 
