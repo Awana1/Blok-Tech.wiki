@@ -1,4 +1,4 @@
-# Static site
+# Week 2 | Static Site
 
 Azam Awan | Klas: Project-Tech-2
 
