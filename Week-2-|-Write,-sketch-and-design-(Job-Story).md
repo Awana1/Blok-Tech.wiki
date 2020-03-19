@@ -1,7 +1,6 @@
 # Week 2 - Write, sketch and design (Job Story)
-**Azam Awan**
 
-**Klas: Project-Tech-2**
+Azam Awan | Klas: Project-Tech-2
 
 ## Job Story
 
