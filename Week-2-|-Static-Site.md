@@ -1,7 +1,6 @@
 # Static site
 
-Azam Awan
-Klas: Project-Tech-2
+Azam Awan | Klas: Project-Tech-2
 
 ## Wat wil ik?
 Ik zit nu op een fase waarbij ik genoeg onderzoek heb gedaan om een beeld te schetsen wat ik wil en hoe ik dat in beeld ga brengen. Nu wordt het tijd om alles te programmeren. Om mezelf beperkt te houden, heb ik besloten om een kleine lijst te maken met key requirements. Deze requirements zullen zelf vereist worden, om verwarring met officiële beoordelingen te voorkomen. 
