@@ -5,6 +5,15 @@ Klas: Project-Tech-2
 
 ## MoSCoW Tabel
 
+De **MoSCoW-methode** is een wijze van prioriteiten stellen binnen het project. De eisen aan het resultaat van de project wordt hieronder ingedeeld. 
+
+* **M - must haves:** Deze eisen moeten in het eindresultaat terugkomen om het eindproduct te laten functioneren.
+* **S - should haves:** deze eisen zijn gewenst. maar zonder is het project wel bruikbaar.
+* **C - could haves:** deze eisen zullen alleen aan bod komen als er tijd genoeg is.
+* **W - won't haves:** Deze eisen zullen in dit project niet aan bod komen maar kunnen in de toekomst, bij een vervolgproject, interessant zijn. 
+
+
+
 Id  | Naam               | Beschrijving  | Prioriteit |
 |----|-------------------| -----|-----:|
 | 1  | Bcryptjs          | Encryptie tool voor wachtwoorden en user data. |Must|
@@ -17,4 +26,5 @@ Id  | Naam               | Beschrijving  | Prioriteit |
 | 8  | Passport-Local.   | Lokale Passport middleware voor authenticatie met een gebruikersnaam en wachtwoord. |Must|
 | 9  | Express-Session   | Session middleware zodat gebruikers kunnen inloggen en ingelogd kunnen blijven |Must|
 | 10 | Slug              | |Must|
-| 11 | Nodemon           | Automatisch herstarten van je server bij elk aanpassing die je als developer maakt |Could|
+| 11 | Nodemon           | Automatisch herstarten van je server bij elk aanpassing die je als developer maakt |Should|
+
