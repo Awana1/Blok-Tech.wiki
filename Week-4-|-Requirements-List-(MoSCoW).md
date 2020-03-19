@@ -1,7 +1,6 @@
 # Week 4 | Requirements List (MoSCoW)
 
-Azam Awan
-Klas: Project-Tech-2
+Azam Awan | Klas: Project-Tech-2
 
 
 ## Job Story
