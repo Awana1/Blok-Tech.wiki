@@ -1,1 +1,0 @@
-Logboek voor Blok Tech!
