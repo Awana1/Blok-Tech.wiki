@@ -1,4 +1,4 @@
-# Week 1 - Styleguide Lovr
+# Week 1 - Style Guide Lovr
 
   
 
