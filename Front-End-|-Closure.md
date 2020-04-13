@@ -54,3 +54,5 @@ Als we naar het bestand **_auth.js_** kijken, dan zal je merken dat we in een ar
 
 Om gebruik te kunnen maken van deze modules. Dienen wij deze eerst op te halen door middel van 'require' met een link naar het bestandsbron.
 
+https://www.sitepoint.com/understanding-module-exports-exports-node-js/
+
