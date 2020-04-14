@@ -44,7 +44,7 @@ router.get('/edit-profile', ensureAuthenticated, (req, res) =>
   }),
 );
 ```
-
+## Toelichting
 In **_auth.js_** wordt er in een array twee diverse functies aangemaakt in combinatie met een npm package. Deze twee functies worden doormiddel van module.exports.
 
 ### Module.exports
