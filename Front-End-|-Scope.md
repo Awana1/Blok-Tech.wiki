@@ -5,7 +5,21 @@ Scope heeft te maken met de zichtbaarheid van variabelen. In JavaScript wordt sc
 ## Voorbeeld
 
 ```javascript
+router.post('/register', (req, res) => {
 
+  const {
+    name,
+    email,
+    password,
+    password2
+  } = req.body;
+  let errors = [];
+
+  if (!name || !email || !password || !password2) {
+    errors.push({
+      msg: 'Vul alle velden in'
+    });
+  }
 ```
 
 ## Toelichting
