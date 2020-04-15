@@ -1,4 +1,4 @@
-# Assignment 2 (A2)
+# Assignment 2 (A2) - Design & Toelichting
 
 Azam Awan | Klas: Project-Tech-2
 
