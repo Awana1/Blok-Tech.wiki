@@ -3,6 +3,7 @@
 Azam Awan | Klas: Project-Tech-2
 
 ## Database model
+Hieronder staat het database model van mijn datingapp. Enkele variabeles die hier worden aangemaakt, zullen regelmatig terugkomen bij het beheren van gebruiker accounts (oproepen, toevoegen, verwijderen & wijzigen)
 
 ```javascript
 // mongoose inladen
