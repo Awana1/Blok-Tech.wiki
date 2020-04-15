@@ -4,7 +4,37 @@ Azam Awan | Klas: Project-Tech-2
 
 ## User Authentication (passport.js)
 
+
+Het enige doel van Passport is het verifiëren van verzoeken, wat het doet door middel van een uitbreidbare set plug-ins die bekend staan ​​als strategieën. 
+
+```javascript
+  passport.use(
+    new LocalStrategy({ usernameField: 'email' }, (email, password, done) => {
+      // gebruiker matchen
+      User.findOne({
+        email: email
+      }).then(user => {
+        if (!user) {
+          // callback
+          return done(null, false, { message: 'Ingevoerde email is niet geregistreerd.' });
+        }
+
+        // wachtwoord controleren met bcrypt
+        // Bron: https://www.npmjs.com/package/bcryptjs
+        bcrypt.compare(password, user.password, (err, isMatch) => {
+          if (err) throw err;
+          if (isMatch) {
+            return done(null, user);
+          } else {
+            return done(null, false, { message: 'Wachtwoord incorrect.' });
+          }
+        });
+      });
+    })
+```
+
 ### Bronnen
+Hanson, J. (2019, 9 december). Npm: passport. Geraadpleegd op 15 april 2020, van https://www.npmjs.com/package/passport
 
 
 ## Password Hashing
@@ -51,8 +81,9 @@ NodeJs biedt diverse modules voor het versleutelen en hashen van gevoelige infor
 
 ### Bronnen
 
-https://crackstation.net/hashing-security.htm#attacks
-https://codeforgeek.com/password-hashing-nodejs/
+Defuse Security. (2019, 5 mei). Secure Salted Password Hashing - How to do it Properly. Geraadpleegd op 15 april 2020, van https://crackstation.net/hashing-security.htm#attacks
+
+S. (2019, 16 mei). Password Hashing in NodeJS - Codeforgeek. Geraadpleegd op 15 april 2020, van https://codeforgeek.com/password-hashing-nodejs/
 
 
 ## App deployment (Heroku)
@@ -62,4 +93,4 @@ Heroku biedt de mogelijkheid om verbinding te maken met een GitHub repository. I
 Vervolgens kies je een branch om te deployen. Ik heb in dit geval voor mijn master branch gekozen omdat ik mijn final versie graag live wil hebben. Heroku biedt ook de optie voor automatische deploys zodra er een wijziging plaats vind in de gekozen branch. 
 
 ### Bronnen
-https://www.freecodecamp.org/news/how-to-deploy-a-nodejs-app-to-heroku-from-github-without-installing-heroku-on-your-machine-433bec770efe/
+FreeCodeCamp. (2019, 12 juni). How to deploy a NodeJS app to Heroku from Github (without installing Heroku on your machine). Geraadpleegd op 15 april 2020, van https://www.freecodecamp.org/news/how-to-deploy-a-nodejs-app-to-heroku-from-github-without-installing-heroku-on-your-machine-433bec770efe/
