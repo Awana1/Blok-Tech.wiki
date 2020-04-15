@@ -16,6 +16,18 @@ Documentatie om onderdeel "**Conceptualisatie**" te onderbouwen:
 * [Week 1 | Benchmark Onderzoek](https://github.com/Awana1/Blok-Tech/wiki/Week-1-%7C-Benchmark-Onderzoek)
 * [Week 1 | Style Guide Lovr](https://github.com/Awana1/Blok-Tech/wiki/Week-1-%7C-Style-Guide-Lovr)
 
+### Functionaliteiten
+
+- Express applicatie
+- PassportJS
+- Wachtwoord hashing en salting
+- Registreren
+- Inloggen
+- Connect met database
+- Data ophalen van database
+- Express validation
+- Account info aanpassen
+
 ## Verbeelden
 
 Ik heb een passende style guide gemaakt voor mijn eindproduct. Ik heb daarbij een heldere en passende job story bedacht die ik wil uitwerken als functie. 
@@ -60,5 +72,5 @@ https://lovr-bt.herokuapp.com/index
 
 ## Conclusie
 
-Ik vond het zeer leerzaam om aan assignment 1 voor Blok-Tech te werken. Ik heb veel geleerd als het gaat om NodeJS en NPM. Daarnaast ben ik meer zelfverzekerd geworden als het gaat om coderen. Ben trots dat ik nu basiskennis beschik en nu verder kan duiken in NPM en NodeJS voor assignment 2.
+Ik vond het zeer leerzaam om aan Assignment 2 voor Blok-Tech te werken. Ik heb veel geleerd als het gaat om NodeJS en NPM. Daarnaast ben ik meer zelfverzekerd geworden als het gaat om coderen.
 
